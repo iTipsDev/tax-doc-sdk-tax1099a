@@ -1,0 +1,54 @@
+{
+  "taxYear" : 2026,
+  "accountId" : "55-643-6188",
+  "taxFormId" : "2303769",
+  "taxFormDate" : "2026-12-31",
+  "issuer" : {
+    "tin" : "00-0277985",
+    "partyType" : "BUSINESS",
+    "businessName" : {
+      "name1" : "DuBuque, Johns and Koch"
+    },
+    "address" : {
+      "line1" : "0598 Billy Greens",
+      "city" : "Cristishire",
+      "region" : "TN",
+      "postalCode" : "83179",
+      "unitType" : "Apt",
+      "unitNumber" : "766"
+    },
+    "phone" : {
+      "number" : "555-867-5309"
+    },
+    "email" : "ellsworth.ferry@hotmail.com"
+  },
+  "recipient" : {
+    "tin" : "000-74-5964",
+    "partyType" : "INDIVIDUAL",
+    "individualName" : {
+      "first" : "Zachary",
+      "middle" : "Javier",
+      "last" : "Muller"
+    },
+    "businessName" : {
+      "name1" : "Zemlak-Wolff"
+    },
+    "address" : {
+      "line1" : "3449 Schmidt Villages",
+      "city" : "South Nevadastad",
+      "region" : "NH",
+      "postalCode" : "52317",
+      "unitType" : "Apt",
+      "unitNumber" : "427"
+    },
+    "email" : "tomas.boyer@gmail.com"
+  },
+  "attributes" : [ ],
+  "links" : [ ],
+  "accountNumber" : "812-02457-6",
+  "dateOfAcquisition" : "2026-12-20",
+  "principalBalance" : 200,
+  "fairMarketValue" : 300,
+  "personallyLiable" : true,
+  "propertyDescription" : "Vacant land"
+}

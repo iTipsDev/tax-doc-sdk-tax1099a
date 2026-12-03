@@ -1,0 +1,54 @@
+{
+  "taxYear" : 2026,
+  "accountId" : "25-820-0417",
+  "taxFormId" : "3022805",
+  "taxFormDate" : "2026-12-31",
+  "issuer" : {
+    "tin" : "00-0277985",
+    "partyType" : "BUSINESS",
+    "businessName" : {
+      "name1" : "DuBuque, Johns and Koch"
+    },
+    "address" : {
+      "line1" : "0598 Billy Greens",
+      "city" : "Cristishire",
+      "region" : "TN",
+      "postalCode" : "83179",
+      "unitType" : "Apt",
+      "unitNumber" : "766"
+    },
+    "phone" : {
+      "number" : "555-867-5309"
+    },
+    "email" : "ellsworth.ferry@hotmail.com"
+  },
+  "recipient" : {
+    "tin" : "000-98-6299",
+    "partyType" : "INDIVIDUAL",
+    "individualName" : {
+      "first" : "Sebrina",
+      "middle" : "Sonny",
+      "last" : "Brakus"
+    },
+    "businessName" : {
+      "name1" : "Schaden, Kirlin and Graham"
+    },
+    "address" : {
+      "line1" : "0308 Gaston Gateway",
+      "city" : "Rileyport",
+      "region" : "TN",
+      "postalCode" : "95127",
+      "unitType" : "Apt",
+      "unitNumber" : "483"
+    },
+    "email" : "darius.stark@yahoo.com"
+  },
+  "attributes" : [ ],
+  "links" : [ ],
+  "accountNumber" : "042-05938-2",
+  "dateOfAcquisition" : "2026-12-27",
+  "principalBalance" : 200,
+  "fairMarketValue" : 300,
+  "personallyLiable" : true,
+  "propertyDescription" : "Vacant land"
+}
